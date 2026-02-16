@@ -1,0 +1,10 @@
+{
+  "name": "repro",
+  "version": "1.0.0",
+  "dependencies": {
+    "@zag-js/toast": "^1.33.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
